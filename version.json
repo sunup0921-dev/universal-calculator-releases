@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.3.0",
-  "versionCode": 37,
-  "tag": "v3.3.0",
-  "releaseNotes": "・練習題庫新增理化，國中、高中共 15 種題型，附解題步驟\n・新增 111～115 年歷屆考題 601 題，含國中會考、學測數學A、分科測驗數學甲、物理、化學，可自動對答案，沒有解題步驟\n・修正一般計算機大數字的逗號下緣被切掉\n・修正矩陣計算結果把手機畫面撐寬，欄位對齊並自動縮放\n・修正部分手機的代數與理化頁面寬出螢幕",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.3.0.apk",
-  "sha256": "d99aac71851c902f96c288bc60a7e7ae5794a7ada9545a9704dc1a014a3f5e37",
-  "publishedAt": "2026-12-15T14:16:51+00:00"
+  "versionName": "3.3.1",
+  "versionCode": 38,
+  "tag": "v3.3.1",
+  "releaseNotes": "・練習題庫作答、解題步驟、選年份與成績畫面改為填滿螢幕，字和按鍵跟著螢幕放大\n・歷屆考題的隨機 10 題移到年份旁邊\n・再練錯題與答對題數改為只算目前科目",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.3.1.apk",
+  "sha256": "1ed37db704ff7eadc6b027b4952ada519fe382b698a4a43a37512d5c24207fc0",
+  "publishedAt": "2026-12-15T14:37:07+00:00"
 }
