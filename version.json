@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.2.0",
-  "versionCode": 35,
-  "tag": "v3.2.0",
-  "releaseNotes": "・新增練習題庫，14 種題型、基礎與進階兩種難度\n・隨機出題，每題都有解題步驟\n・自動記錄各題型答對率，錯題可以再練\n・不用連網，紀錄只存在手機",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.2.0.apk",
-  "sha256": "370225a55402aead013e6082126c82c28f22feff6fa29c041e8d1f4dd7e3fc41",
-  "publishedAt": "2026-12-15T10:09:07+00:00"
+  "versionName": "3.2.1",
+  "versionCode": 36,
+  "tag": "v3.2.1",
+  "releaseNotes": "・統計的變異係數、偏態、峰態註明是母體算法\n・機率極小時不再顯示 0%\n・歐姆定律正負號不合理會提醒\n・日期可算西元 100 年以前\n・極細長三角形的角度正確\n・理化直覺輸入漏打逗號會提醒\n・錯誤回報匯出後 3/4 不會變成日期\n・手機空間不足、紀錄沒存成功會提醒",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.2.1.apk",
+  "sha256": "41ee260795a20c926bebffddf86e78f6b34bd5000e83e9f6a9814c9030f447ed",
+  "publishedAt": "2026-12-15T10:25:13+00:00"
 }
