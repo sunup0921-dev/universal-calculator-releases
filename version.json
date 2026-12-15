@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.3.1",
-  "versionCode": 38,
-  "tag": "v3.3.1",
-  "releaseNotes": "・練習題庫作答、解題步驟、選年份與成績畫面改為填滿螢幕，字和按鍵跟著螢幕放大\n・歷屆考題的隨機 10 題移到年份旁邊\n・再練錯題與答對題數改為只算目前科目",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.3.1.apk",
-  "sha256": "1ed37db704ff7eadc6b027b4952ada519fe382b698a4a43a37512d5c24207fc0",
-  "publishedAt": "2026-12-15T14:37:07+00:00"
+  "versionName": "3.4.0",
+  "versionCode": 39,
+  "tag": "v3.4.0",
+  "releaseNotes": "・練習題庫新增匯出，可把新考卷、這回合作答結果、錯題本或歷屆考題存成 PDF 或 Word 檔\n・可選擇附答案、解題步驟、姓名班級欄和計算空間，匯出前先看 A4 預覽\n・直接存到手機的「下載/萬能計算機」或分享給別人，不用連網\n・歷屆考題沿用原卷題號，題組共用的文章和圖一起匯出\n・較長的提示文字不再變成一大團",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.4.0.apk",
+  "sha256": "5d1686e80f0827a85ea0347dd5bc8410f6fe87bc4b816ff8b16128bbd0541351",
+  "publishedAt": "2026-12-15T22:46:50+00:00"
 }
