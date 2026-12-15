@@ -1,0 +1,10 @@
+{
+  "app": "萬能計算機",
+  "versionName": "3.1.0",
+  "versionCode": 33,
+  "tag": "v3.1.0",
+  "releaseNotes": "・新增新版提醒，頁尾也可以手動檢查更新\n・修正每日複利、每季／每年複利的利息計算\n・修正 sin 180°、tan 90°、階乘、因式分解、鞋碼等計算錯誤\n・√2、x² 可以直接輸入，世界時間自動含夏令時間",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.1.0.apk",
+  "sha256": "b82a7fa46a04aed9015a292616b4ecdeaa8a4ec77bc130fb899b28f211ca74a4",
+  "publishedAt": "2026-12-15T08:56:23+00:00"
+}
