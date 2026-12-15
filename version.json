@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.1.1",
-  "versionCode": 34,
-  "tag": "v3.1.1",
-  "releaseNotes": "・修正 3÷1/2 這類整數除以分數\n・修正小數重根方程式、x²+1/2x 係數、sin−10、log 底數等輸入判讀\n・統計不再多算一筆 0，整欄「1,234」正確匯入\n・逗號打錯會提示，不再把 1,5 當成 15\n・多邊形點順序打錯會提醒\n・大數計算不再卡住\n・切換深色模式或字型大小不會清掉輸入\n・世界時間打開就更新\n・一般計算機的 % 改成和一般計算機相同（1000−20% = 800）\n・統計註明四分位數採 Excel 算法",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.1.1.apk",
-  "sha256": "9f40e35ac542eaa0b55a1bed1bb1d8beb29be34defe990aebca63d52fae5ef58",
-  "publishedAt": "2026-12-15T09:29:22+00:00"
+  "versionName": "3.2.0",
+  "versionCode": 35,
+  "tag": "v3.2.0",
+  "releaseNotes": "・新增練習題庫，14 種題型、基礎與進階兩種難度\n・隨機出題，每題都有解題步驟\n・自動記錄各題型答對率，錯題可以再練\n・不用連網，紀錄只存在手機",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.2.0.apk",
+  "sha256": "370225a55402aead013e6082126c82c28f22feff6fa29c041e8d1f4dd7e3fc41",
+  "publishedAt": "2026-12-15T10:09:07+00:00"
 }
