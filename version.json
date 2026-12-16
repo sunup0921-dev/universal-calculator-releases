@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.4.0",
-  "versionCode": 39,
-  "tag": "v3.4.0",
-  "releaseNotes": "・練習題庫新增匯出，可把新考卷、這回合作答結果、錯題本或歷屆考題存成 PDF 或 Word 檔\n・可選擇附答案、解題步驟、姓名班級欄和計算空間，匯出前先看 A4 預覽\n・直接存到手機的「下載/萬能計算機」或分享給別人，不用連網\n・歷屆考題沿用原卷題號，題組共用的文章和圖一起匯出\n・較長的提示文字不再變成一大團",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.4.0.apk",
-  "sha256": "5d1686e80f0827a85ea0347dd5bc8410f6fe87bc4b816ff8b16128bbd0541351",
-  "publishedAt": "2026-12-15T22:46:50+00:00"
+  "versionName": "3.5.0",
+  "versionCode": 40,
+  "tag": "v3.5.0",
+  "releaseNotes": "・練習題庫可以選出題範圍：國小一到六年級、國中七到九年級或全部、高中高一到高三或全部，平常練習和出考卷都適用\n・題型由 29 種增加到 88 種，每個年級都有題目，新增九九乘法、根式、三角比、向量、矩陣、微積分等\n・「匯出」改名「出考卷」，按鈕更清楚\n・分錯年級的題型已調整，例如等差數列移到八年級、簡單機率移到九年級\n・iPhone 網頁版的 A4 預覽不再空白",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.5.0.apk",
+  "sha256": "778c8560d0b6d73680d414cf3ab7704176fa94e1462ada76db0760e4dfa31290",
+  "publishedAt": "2026-12-16T01:21:42+00:00"
 }
