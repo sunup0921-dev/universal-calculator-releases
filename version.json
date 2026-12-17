@@ -1,10 +1,10 @@
 {
   "app": "萬能計算機",
-  "versionName": "3.6.1",
-  "versionCode": 42,
-  "tag": "v3.6.1",
-  "releaseNotes": "・出考卷的小預覽可以直接往下滑看每一頁，字也放大，上方會顯示目前第幾頁\n・iPhone 網頁版打開時會自動換成新版，不用再按更新，正在計算或作答時不會打斷",
-  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.6.1.apk",
-  "sha256": "8b4c5800ef29df329668aaffaa40f33418951152b75ff19c54490125c93afdb9",
-  "publishedAt": "2026-12-16T02:53:47+00:00"
+  "versionName": "3.6.2",
+  "versionCode": 43,
+  "tag": "v3.6.2",
+  "releaseNotes": "・一般計算機長算式自動捲到最新輸入，不用再自己滑\n・數字鍵觸控範圍加大，比較好按、不易誤觸",
+  "apkUrl": "https://github.com/sunup0921-dev/universal-calculator-releases/raw/main/apk/UniversalCalculator-v3.6.2.apk",
+  "sha256": "80b95433ab52adf1b60f32e61d2fbf4abf4e3d903c9efaabfb1151c80f38441a",
+  "publishedAt": "2026-12-17T06:23:00+00:00"
 }
